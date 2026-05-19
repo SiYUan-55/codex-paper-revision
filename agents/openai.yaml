@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journal Paper Revision"
+  short_description: "Target-journal guided paper diagnosis and revision."
+  default_prompt: "Review and revise my paper for a target journal."
